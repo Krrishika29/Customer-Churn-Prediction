@@ -1,13 +1,19 @@
+# Virtual Environment
 .venv/
-__pycache__/
 
-.ipynb_checkpoints/
-
-*.pyc
-
-images/
-
+# Dataset
 data/
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# Optional
+images/
