@@ -36,3 +36,12 @@ data/WA_Fn-UseC_-Telco-Customer-Churn.csv
 - Detected blank values in `TotalCharges`.
 - Checked duplicates.
 - Created a data dictionary.
+
+### Day 2
+
+### Data Cleaning
+
+- Converted `TotalCharges` from object to float.
+- Detected 11 hidden missing values represented as blank strings.
+- Removed affected records (<0.2% of the dataset).
+- Final dataset size: 7032 rows.
