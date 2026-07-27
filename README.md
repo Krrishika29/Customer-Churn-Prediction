@@ -52,3 +52,18 @@ data/WA_Fn-UseC_-Telco-Customer-Churn.csv
 2. Approximately 26.5% of customers churned.
 3. The problem is a binary classification task.
 4. The dataset exhibits moderate class imbalance.
+
+## Exploratory Data Analysis
+
+Completed analyses:
+
+- Churn Distribution
+- Gender vs Churn
+- Senior Citizen vs Churn
+- Contract Type vs Churn
+
+Key Findings:
+
+1. Gender has minimal impact on churn.
+2. Senior citizens churn more frequently.
+3. Month-to-month customers exhibit significantly higher churn rates.
