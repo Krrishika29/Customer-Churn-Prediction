@@ -45,3 +45,10 @@ data/WA_Fn-UseC_-Telco-Customer-Churn.csv
 - Detected 11 hidden missing values represented as blank strings.
 - Removed affected records (<0.2% of the dataset).
 - Final dataset size: 7032 rows.
+
+## Initial Findings
+
+1. The dataset contains 7032 records after cleaning.
+2. Approximately 26.5% of customers churned.
+3. The problem is a binary classification task.
+4. The dataset exhibits moderate class imbalance.
