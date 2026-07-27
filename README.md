@@ -67,3 +67,13 @@ Key Findings:
 1. Gender has minimal impact on churn.
 2. Senior citizens churn more frequently.
 3. Month-to-month customers exhibit significantly higher churn rates.
+
+## Key Findings
+
+- Approximately 26.5% of customers churned.
+- Month-to-month customers exhibit the highest churn rates.
+- Senior citizens churn more frequently.
+- Customers with higher monthly charges are more likely to churn.
+- Fiber optic users exhibit elevated churn rates.
+- Electronic check is associated with higher churn.
+- Tenure is strongly correlated with TotalCharges.
