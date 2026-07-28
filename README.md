@@ -77,3 +77,9 @@ Key Findings:
 - Fiber optic users exhibit elevated churn rates.
 - Electronic check is associated with higher churn.
 - Tenure is strongly correlated with TotalCharges.
+
+### Day 3
+
+### Feature Engineering
+
+- Created 5 new features - TenureGroup, AvgMonthlySpend, HasFamily, NumServices, HighMonthlyCharge
