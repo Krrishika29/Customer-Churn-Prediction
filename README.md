@@ -80,6 +80,19 @@ Key Findings:
 
 ### Day 3
 
-### Feature Engineering
+## Feature Engineering
 
-- Created 5 new features - TenureGroup, AvgMonthlySpend, HasFamily, NumServices, HighMonthlyCharge
+Created custom features:
+
+1. TenureGroup
+2. AvgMonthlySpend
+3. HasFamily
+4. NumServices
+5. HighMonthlyCharge
+
+Preprocessing:
+
+- One-hot encoding
+- Label encoding
+- Feature scaling
+- Stratified train-test split
